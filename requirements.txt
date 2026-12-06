@@ -1,0 +1,8 @@
+numpy
+opencv-python
+Pillow
+scipy
+torch
+tensorboard
+tqdm
+PyYAML

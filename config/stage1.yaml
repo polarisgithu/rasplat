@@ -1,0 +1,34 @@
+name: rasplat_stage1
+
+restore_ckpt: null
+lr: 0.0002
+wdecay: 0.00001
+batch_size: 2
+num_workers: 4
+num_steps: 100000
+seed: 1314
+output_root: runs
+
+dataset:
+  source_id: [0, 1]
+  train_novel_id: null
+  val_novel_id: null
+  src_res: 1024
+  use_processed_data: true
+  data_root: /path/to/rasplat_dataset
+
+raft:
+  mixed_precision: true
+  train_iters: 18
+  val_iters: 18
+  encoder_dims: [32, 48, 96]
+  hidden_dims: [96, 96, 96]
+  max_disp: 512
+  K_value: 3
+  n_downsample: 3
+  n_gru_layers: 1
+  feature_downsample: 8
+
+record:
+  loss_freq: 500
+  eval_freq: 1000

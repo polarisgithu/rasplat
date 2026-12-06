@@ -1,0 +1,56 @@
+name: rasplat_stage2
+
+stage1_ckpt: /path/to/stage1/checkpoints/final.pth
+restore_ckpt: null
+lr: 0.0002
+wdecay: 0.00001
+batch_size: 2
+num_workers: 4
+num_steps: 40000
+seed: 1314
+output_root: runs
+
+dataset:
+  source_id: [0, 1]
+  train_novel_id: [2, 3, 4]
+  val_novel_id: [3]
+  src_res: 1024
+  use_hr_img: false
+  use_processed_data: true
+  data_root: /path/to/rasplat_dataset
+  bg_color: [0, 0, 0]
+
+raft:
+  mixed_precision: true
+  train_iters: 18
+  val_iters: 18
+  encoder_dims: [32, 48, 96]
+  hidden_dims: [96, 96, 96]
+  max_disp: 512
+  K_value: 3
+  n_downsample: 3
+  n_gru_layers: 1
+  feature_downsample: 8
+
+gsnet:
+  encoder_dims: [32, 48, 96]
+  decoder_dims: [48, 64, 96]
+  parm_head_dim: 32
+
+voxel_gs:
+  voxel_size: 0.02
+  feature_dim: 64
+  ambiguity_dim: 5
+  freeze_stereo_frontend: false
+  grouped_lr: false
+  pretrained_lr_scale: 0.5
+  voxel_lr_scale: 4.0
+
+loss:
+  flow_weight: 1.0
+  rgb_weight: 0.8
+  ssim_weight: 0.2
+
+record:
+  loss_freq: 250
+  eval_freq: 1000
