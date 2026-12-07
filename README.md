@@ -2,6 +2,9 @@
 
 Reliability-aware Gaussian Splatting for generalizable human novel-view synthesis.
 
+<img src="images/pipeline.png" alt="Pipeline" width="600">
+
+
 ## Installation
 
 Use Python 3.10, PyTorch 2.0.1, and CUDA 11.8.
@@ -63,6 +66,20 @@ Configure the dataset and stage initialization settings in `config/stage1.yaml` 
 CUDA_VISIBLE_DEVICES=0 python train_stage1.py --config config/stage1.yaml
 CUDA_VISIBLE_DEVICES=0 python train_stage2.py --config config/stage2.yaml
 ```
+
+## Results
+
+### Comparison Results
+
+Comparison with other methods.
+
+<img src="images/Comparison%20Results.png" alt="Comparison results" width="600">
+
+### Results on Real Captured Data 
+
+Results on real-world captured data provided by GPS-Gaussian.
+
+<img src="images/Real%20Dataset%20Results.png" alt="Results on real captured data" width="400">
 
 ## Acknowledgements
 
