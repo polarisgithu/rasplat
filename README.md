@@ -2,8 +2,12 @@
 
 Reliability-aware Gaussian Splatting for generalizable human novel-view synthesis.
 
-<img src="images/pipeline.png" alt="Pipeline" width="600">
+<img src="images/Introduction.png" alt="intro" width="300">
+Representative geometric failures in depth-driven human Gaussian Splatting. The right panels show point clouds back-projected from depth maps predicted for the source images on the left. The first two rows visualize the same point cloud from two different viewpoints. Cyan denotes single-view Gaussian center mislocalization caused by depth errors; orange denotes boundary/occlusion floaters; and red denotes cross-view misalignment of corresponding surfaces, producing double layers in the combined point.
 
+
+<img src="images/pipeline.png" alt="Pipeline" width="600">
+Overview of RASplat. Given a target viewpoint, two adjacent source views are processed by a shared encoder. Depth Reliability Characterization estimates primary geometry and extracts Geometry Reliability Descriptors (GRDs) from candidate responses and cross-view consistency. The primary geometry, image features, and GRDs are organized in a shared 3D voxel space, where Reliability-Aware Voxel Support reasons about local cross-view support and generates reliability-aware features for Gaussian attribute prediction. Finally, Gaussians from both views are combined and rendered from the target viewpoint.
 
 ## Installation
 
