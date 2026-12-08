@@ -75,16 +75,19 @@ CUDA_VISIBLE_DEVICES=0 python train_stage2.py --config config/stage2.yaml
 
 ### Comparison Results
 
-Comparison with other methods.
+Comparison with other methods. Qualitative comparison on THuman2.0 and THumanSit datasets. RASplat produces more continuous silhouettes and reduces floating artifacts and ghosting caused by depth errors and cross-view geometric inconsistency.
 
 <img src="images/Comparison%20Results.png" alt="Comparison results" width="600">
 
 ### Results on Real Captured Data 
 
-Results on real-world captured data provided by GPS-Gaussian.
+Results on real-world captured data provided by [GPS-Gaussian](https://github.com/aipixel/GPS-Gaussian). The enlarged regions demonstrate that RASplat preserves finer details and cleaner boundaries, whereas GPS-Gaussian produces blurred textures, structural distortions, and inaccurate silhouettes.
 
 <img src="images/Real%20Dataset%20Results.png" alt="Results on real captured data" width="400">
 
+## Contact
+For questions about this research, please contact us: wtao@bupt.edu.cn
+
 ## Acknowledgements
 
-This project builds on GPS-Gaussian and MC-Stereo. We thank their authors for sharing their code.
+This project builds on [GPS-Gaussian](https://github.com/aipixel/GPS-Gaussian) and [MC-Stereo](https://github.com/MiaoJieF/MC-Stereo)  . We thank their authors for sharing their code.
