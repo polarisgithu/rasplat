@@ -2,6 +2,9 @@
 
 Reliability-aware Gaussian Splatting for generalizable human novel-view synthesis.
 
+
+Our paper is now available on [arXiv](https://arxiv.org/abs/2612.26485).
+
 <img src="images/Introduction.png" alt="intro" width="300">
 Representative geometric failures in depth-driven human Gaussian Splatting. The right panels show point clouds back-projected from depth maps predicted for the source images on the left. The first two rows visualize the same point cloud from two different viewpoints. Cyan denotes single-view Gaussian center mislocalization caused by depth errors; orange denotes boundary/occlusion floaters; and red denotes cross-view misalignment of corresponding surfaces, producing double layers in the combined point.
 
